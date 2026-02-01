@@ -1,2 +1,14 @@
-# Automated-Spatial-Analysis-Reporting-Pipeline
-• Built an end-to-end python automation pipeline for spatial analysis including buffering, clipping, spatial joins, and overlays. • Automated processing of large geospatial datasets for urban planning and infrastructure analysis. • Improved analysis turnaround time by 50%
+# Automated Spatial Analysis & Reporting Pipeline
+
+## Description
+End-to-end Python automation pipeline for spatial analysis used in urban planning and infrastructure analysis.
+
+## Features
+- Buffering
+- Clipping
+- Spatial Join
+- Overlay analysis
+- Automated report generation
+
+## Impact
+Improved spatial analysis turnaround time by ~50%.
